@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "SegoUI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 1rem; 
+    line-height: 1.5;
+    color: #1f2937; 
+}
+
+.form-container {
+    width: 100%;
+    max-width: 32rem;
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 1rem; 
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2prgba(0, 0, 0, 0.05);
+}
+
+.form-title {
+    font-size: 1.875rem; 
+    font-weight: 700; 
+    text-align: center;
+    margin-bottom: 2rem; 
+}
+
+#registrationForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; /* space-y-6 */
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500; 
+    color: #374151; 
+    margin-bottom: 0.25rem; 
+}
+
+.form-input {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); 
+    transition: all 0.3s ease-in-out;
+    font-size: 1rem;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.form-input.input-error {
+    border-color: #ef4444; 
+}
+.form-input.input-error:focus {
+    box-shadow: 0 0 0 2px #ef4444; 
+}
+
+.form-input.input-success {
+    border-color: #22c55e;
+}
+.form-input.input-success:focus {
+    box-shadow: 0 0 0 2px #22c55e;
+}
+
+.error-message {
+    color: #ef4444;
+    font-size: 0.875rem; 
+    transition: all 0.3s ease-in-out;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    margin-top: 0;
+}
+
+.error-message.show {
+    max-height: 50px; 
+    opacity: 1;
+    margin-top: 0.25rem;
+}
+
+.username-counter {
+    font-size: 0.875rem;
+    color: #6b7280; 
+    margin-top: 0.25rem; 
+}
+.username-counter.error {
+    color: #ef4444; 
+}
+.username-feedback {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.password-wrapper {
+    position: relative;
+    display: flex;
+}
+
+.password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 0.75rem;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #6b7280;
+}
+
+.password-toggle:hover {
+    color: #1f2937;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 0.75rem 1rem; 
+    background-color: #2563eb; 
+    color: white;
+    font-weight: 600; 
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.submit-button:hover {
+    background-color: #1d4ed8; 
+}
+
+.submit-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #3b82f6, 0 0 0 4px #bfdbfe;
+}
+
+.submit-button:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.success-message {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: #dcfce7; 
+    color: #166534;
+    border: 1px solid #86efac; 
+    border-radius: 0.5rem;
+}
+        
+.hidden {
+    display: none;
+}
+#passwordToggle{
+    height: 20px;
+    width: 20px;
+}
